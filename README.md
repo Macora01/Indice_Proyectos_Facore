@@ -14,7 +14,7 @@
 | 1 | ProGesVen v2 | 🟢 Estable | [ver](https://raw.githubusercontent.com/Macora01/ProGesVen/v2/docs/manual-tecnico.md) | Recuperar ventas recientes si Hostinger restaura contenedor v1 |
 | 2 | facore-inventory v2 | 🟡 En curso | [ver](https://raw.githubusercontent.com/Macora01/facore-inventory/v2/TECH.md) | Cargar remanente PV-2025 y cambiar contraseña admin |
 | 3 | SII Extractor | 🟡 En curso | [ver](https://github.com/Macora01/sii-extractor/blob/main/SII_EXTRACTOR.md) (repo privado, requiere login) | Alertas Discord del worker; apagar el cron del Mac tras la mensual de noviembre; validar monetización con pilotos |
-| 4 | qre-clau (lector QR, qrc.facore.cl) — v01.14.01 | 🟡 En curso | [ver](https://github.com/Macora01/qre-clau/blob/main/README.md) (repo privado, requiere login) | v01.14.01 fusionada en main (PR #1 a #4): redeploy manual en Coolify, probar cámara y "Compartir" en el teléfono; definir cuenta SMTP para correo directo |
+| 4 | qre-clau (lector QR, qrc.facore.cl) — v01.14.01 | 🟡 En curso | [ver](https://github.com/Macora01/qre-clau/blob/main/README.md) (repo privado, requiere login) | v01.14.01 desplegada en qrc.facore.cl (2026-12-16, Coolify en coolify.facore.cl). Pendiente: probar cámara y "Compartir" en el teléfono; definir cuenta SMTP para correo directo |
 
 ---
 
@@ -35,8 +35,9 @@
 - Versión normalizada a vVV.RR.MM: `frontend/src/version.js` pasa de `01.13.001` a `01.13.02`; se muestra en la pantalla de login
 - [PR #1](https://github.com/Macora01/qre-clau/pull/1) cerrado sin fusionar: el formato vVV.RR.MM llegó a main dentro del PR #4. Deploy manual en Coolify
 - **v01.13.03 fusionada en main ([PR #2](https://github.com/Macora01/qre-clau/pull/2)):** lector más robusto. Corrige que los escaneos con cámara ignoraran cambios de cantidad/categoría/ubicación hechos tras abrir la cámara, y que el escáner quedara pausado sin salida si el servidor rechazaba un código. Sesión expirada guarda el código en la cola local. Mensajes de cámara específicos con botón "Reintentar cámara"; QR abre la cámara trasera directo con cuadro cuadrado.
-- **v01.13.04 en revisión ([PR #3](https://github.com/Macora01/qre-clau/pull/3)):** guardar y eliminar archivos en lote en "Archivos CSV". Casilla por archivo y "Seleccionar todos", descarga de los seleccionados en un ZIP de CSV o de XLSX, y "Eliminar seleccionados" con doble confirmación (solo borra los ya descargados). Parte de la rama del PR #2: fusionarlo trae también #1 y #2 sin conflictos
+- **v01.13.04 fusionada en main ([PR #3](https://github.com/Macora01/qre-clau/pull/3)):** guardar y eliminar archivos en lote en "Archivos CSV". Casilla por archivo y "Seleccionar todos", descarga de los seleccionados en un ZIP de CSV o de XLSX, y "Eliminar seleccionados" con doble confirmación (solo borra los ya descargados). Parte de la rama del PR #2: fusionarlo trae también #1 y #2 sin conflictos
 - **v01.14.01 fusionada en main ([PR #4](https://github.com/Macora01/qre-clau/pull/4)):** enviar y dar formato en "Archivos CSV". Botón "Enviar" por archivo y para seleccionados: elegir, reordenar y renombrar columnas (más fecha y hora separadas), fila de títulos y separador CSV; se guarda como plantilla. Compartir nativo en el teléfono (WhatsApp, Gmail…) con el archivo adjunto, WhatsApp vía wa.me en el computador, y correo con adjunto si se configuran las variables `SMTP_*` en Coolify (si no, abre el programa de correo). Apilado sobre el PR #3: fusionarlo trae #1, #2 y #3
+- **v01.14.01 desplegada (2026-12-16):** redeploy manual en Coolify (panel ahora en coolify.facore.cl, proyecto qre-clau > production), commit 30851ae, login muestra v01.14.01
 - Ideas pendientes (no implementadas): linterna en la cámara, pausar la cámara al cambiar de pestaña, aviso visual de duplicado antes de guardar
 
 ---
