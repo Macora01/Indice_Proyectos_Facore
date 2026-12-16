@@ -14,6 +14,7 @@
 | 1 | ProGesVen v2 | 🟢 Estable | [ver](https://raw.githubusercontent.com/Macora01/ProGesVen/v2/docs/manual-tecnico.md) | Recuperar ventas recientes si Hostinger restaura contenedor v1 |
 | 2 | facore-inventory v2 | 🟡 En curso | [ver](https://raw.githubusercontent.com/Macora01/facore-inventory/v2/TECH.md) | Cargar remanente PV-2025 y cambiar contraseña admin |
 | 3 | SII Extractor | 🟡 En curso | [ver](https://github.com/Macora01/sii-extractor/blob/main/SII_EXTRACTOR.md) (repo privado, requiere login) | Alertas Discord del worker; apagar el cron del Mac tras la mensual de noviembre; validar monetización con pilotos |
+| 4 | qre-clau (lector QR, qrc.facore.cl) — v01.13.02 | 🟡 En curso | [ver](https://github.com/Macora01/qre-clau/blob/main/README.md) (repo privado, requiere login) | Mergear [PR #1](https://github.com/Macora01/qre-clau/pull/1) (versión vVV.RR.MM) y desplegar en Coolify |
 
 ---
 
@@ -26,6 +27,13 @@
 | 🔴 | Bloqueado — esperando algo externo |
 | ⚫ | Pausado — sin actividad reciente |
 | ✅ | Terminado |
+
+---
+
+## Notas qre-clau (2026-12-16)
+
+- Versión normalizada a vVV.RR.MM: `frontend/src/version.js` pasa de `01.13.001` a `01.13.02`; se muestra en la pantalla de login
+- En revisión: [PR #1](https://github.com/Macora01/qre-clau/pull/1). Deploy manual en Coolify
 
 ---
 
@@ -63,4 +71,4 @@
 
 ---
 
-*Última actualización: 2026-10-17*
+*Última actualización: 2026-12-16*
