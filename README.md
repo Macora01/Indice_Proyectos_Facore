@@ -15,6 +15,7 @@
 | 2 | facore-inventory v2 | 🟡 En curso | [ver](https://raw.githubusercontent.com/Macora01/facore-inventory/v2/TECH.md) | Cargar remanente PV-2025 y cambiar contraseña admin |
 | 3 | SII Extractor | 🟡 En curso | [ver](https://github.com/Macora01/sii-extractor/blob/main/SII_EXTRACTOR.md) (repo privado, requiere login) | Alertas Discord del worker; apagar el cron del Mac tras la mensual de noviembre; validar monetización con pilotos |
 | 4 | qre-clau (lector QR, qrc.facore.cl) — v01.14.01 | 🟡 En curso | [ver](https://github.com/Macora01/qre-clau/blob/main/README.md) (repo privado, requiere login) | Probar en el teléfono la cámara y "Compartir" |
+| 5 | Simulaciones (videos para Instagram) | 🟡 En curso | Sin repositorio (código en los archivos del proyecto de Claude) | Revisar los dos videos antes de publicarlos |
 
 ---
 
@@ -27,6 +28,15 @@
 | 🔴 | Bloqueado — esperando algo externo |
 | ⚫ | Pausado — sin actividad reciente |
 | ✅ | Terminado |
+
+---
+
+## Notas Simulaciones (2026-12-24)
+
+- Simulaciones en video vertical (1080x1920) para Reels de Instagram. Lista de 50 ideas en el chat del proyecto "Simulaciones" de Claude; van 2
+- **Motor de combustión de 4 tiempos v01.01.01:** MP4 de 26,6 s con sonido sintetizado. Video y código en la carpeta `motor-4-tiempos/` de los archivos del proyecto
+- **Motor eléctrico v01.01.01** (corriente continua con escobillas): MP4 de 36 s sin sonido, con portada. Video y código en la carpeta `motor-electrico/` de los archivos del proyecto
+- Pendiente: que Mario revise ambos videos (incluido el sonido del motor de 4 tiempos) antes de publicarlos
 
 ---
 
@@ -77,4 +87,4 @@
 
 ---
 
-*Última actualización: 2026-12-16*
+*Última actualización: 2026-12-24*
