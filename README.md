@@ -43,7 +43,7 @@
   - Órbitas y velocidad de escape: 43 s, `orbitas-escape/`
   - Corazón bombeando: 32 s, `corazon/`
   - Interés compuesto: 33 s, `interes-compuesto/`
-- Pendiente: que Mario revise los videos y su audio antes de publicarlos, y guardar en su Mac la primera simulación de cada grupo
+- Pendiente: que Mario revise los videos y su audio antes de publicarlos
 
 ---
 
