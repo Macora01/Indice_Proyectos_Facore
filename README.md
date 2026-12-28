@@ -16,6 +16,7 @@
 | 3 | SII Extractor | 🟡 En curso | [ver](https://github.com/Macora01/sii-extractor/blob/main/SII_EXTRACTOR.md) (repo privado, requiere login) | Alertas Discord del worker; apagar el cron del Mac tras la mensual de noviembre; validar monetización con pilotos |
 | 4 | qre-clau (lector QR, qrc.facore.cl) — v01.14.01 | 🟡 En curso | [ver](https://github.com/Macora01/qre-clau/blob/main/README.md) (repo privado, requiere login) | Probar en el teléfono la cámara y "Compartir" |
 | 5 | Simulaciones (videos para Instagram) | 🟡 En curso | Sin repositorio (código en los archivos del proyecto de Claude) | Revisar los ocho videos antes de publicarlos |
+| 6 | Reporte VLT diario y cierre por localidad — v01.01.01 | 🟡 En curso | Sin repositorio (rutina programada en el proyecto "Reporte VLT diario" de Claude) | Verificar la primera ejecución automática de las 22:00 |
 
 ---
 
@@ -28,6 +29,18 @@
 | 🔴 | Bloqueado — esperando algo externo |
 | ⚫ | Pausado — sin actividad reciente |
 | ✅ | Terminado |
+
+---
+
+## Notas Reporte VLT diario (2026-12-28)
+
+- **v01.01.01:** rutina diaria a las 22:00 (hora de Chile) en el proyecto "Reporte VLT diario" de Claude. Lee las ventas del día en Haulmer y hace dos cosas:
+  - **Carga VLT:** calcula la venta sin IVA (total / 1,19) y el número de ventas de VLT, los muestra a Mario y, solo con su "apruebo" en el hilo, los ingresa en el portal de Vivo
+  - **Cierre por localidad:** monto, número de ventas y ticket promedio por localidad y total del negocio, en el hilo y por correo
+- Cálculo validado con los datos del 21 al 27 de diciembre. Prueba de escritura en el portal hecha con una corrección del día 27
+- Requisitos: Mac encendido, con Chrome y la app de Claude abiertos, y sesiones de Haulmer y Vivo abiertas. Las claves y los códigos los ingresa siempre Mario
+- WhatsApp evaluado y descartado por ahora: exige la API de WhatsApp Business de Meta
+- Pendiente: verificar la primera ejecución automática, ver cuánto duran las sesiones y definir la localidad de Volante 01, 02 y 03
 
 ---
 
@@ -94,4 +107,4 @@
 
 ---
 
-*Última actualización: 2026-12-24*
+*Última actualización: 2026-12-28*
