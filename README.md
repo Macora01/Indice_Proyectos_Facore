@@ -16,7 +16,7 @@
 | 3 | SII Extractor | 🟡 En curso | [ver](https://github.com/Macora01/sii-extractor/blob/main/SII_EXTRACTOR.md) (repo privado, requiere login) | Alertas Discord del worker; apagar el cron del Mac tras la mensual de noviembre; validar monetización con pilotos |
 | 4 | qre-clau (lector QR, qrc.facore.cl) — v01.14.01 | 🟡 En curso | [ver](https://github.com/Macora01/qre-clau/blob/main/README.md) (repo privado, requiere login) | Probar en el teléfono la cámara y "Compartir" |
 | 5 | Simulaciones (videos para Instagram) | 🟡 En curso | Sin repositorio (código en los archivos del proyecto de Claude) | Revisar los ocho videos antes de publicarlos |
-| 6 | Reporte VLT diario y cierre por localidad — v01.01.01 | 🟡 En curso | Sin repositorio (rutina programada en el proyecto "Reporte VLT diario" de Claude) | Verificar la primera ejecución automática de las 22:00 |
+| 6 | Reporte VLT diario y cierre por localidad — v01.01.02 | 🟡 En curso | Sin repositorio (rutina programada en el proyecto "Reporte VLT diario" de Claude) | Definir la localidad de Volante 01, 02 y 03 |
 
 ---
 
@@ -40,7 +40,8 @@
 - Cálculo validado con los datos del 21 al 27 de diciembre. Prueba de escritura en el portal hecha con una corrección del día 27
 - Requisitos: Mac encendido, con Chrome y la app de Claude abiertos, y sesiones de Haulmer y Vivo abiertas. Las claves y los códigos los ingresa siempre Mario
 - WhatsApp evaluado y descartado por ahora: exige la API de WhatsApp Business de Meta
-- Pendiente: verificar la primera ejecución automática, ver cuánto duran las sesiones y definir la localidad de Volante 01, 02 y 03
+- **v01.01.02:** primera ejecución automática completa (28 de diciembre): lectura, cierre, aprobación, ingreso en Vivo y comprobación. La sesión de Vivo caduca en menos de 2 horas, así que Mario ingresa el código cada noche en el Mac
+- Pendiente: definir la localidad de Volante 01, 02 y 03
 
 ---
 
