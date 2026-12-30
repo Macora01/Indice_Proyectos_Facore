@@ -16,7 +16,7 @@
 | 3 | SII Extractor | 🟡 En curso | [ver](https://github.com/Macora01/sii-extractor/blob/main/SII_EXTRACTOR.md) (repo privado, requiere login) | Alertas Discord del worker; apagar el cron del Mac tras la mensual de noviembre; validar monetización con pilotos |
 | 4 | qre-clau (lector QR, qrc.facore.cl) — v01.14.01 | 🟡 En curso | [ver](https://github.com/Macora01/qre-clau/blob/main/README.md) (repo privado, requiere login) | Probar en el teléfono la cámara y "Compartir" |
 | 5 | Simulaciones (videos para Instagram) | 🟡 En curso | Sin repositorio (código en los archivos del proyecto de Claude) | Revisar los ocho videos antes de publicarlos |
-| 6 | Reporte VLT diario y cierre por localidad — v01.03.01 | 🟡 En curso | Sin repositorio (rutina programada en el proyecto "Reporte VLT diario" de Claude) | Definir la localidad de Volante 01, 02 y 03 |
+| 6 | Reporte VLT diario y cierre por localidad — v01.03.02 | 🟡 En curso | Sin repositorio (rutina programada en el proyecto "Reporte VLT diario" de Claude) | Definir la localidad de Volante 01, 02 y 03 |
 
 ---
 
@@ -44,7 +44,8 @@
 - **v01.02.01:** reportes mensuales en Excel, `Vivo_AAAA_MM.xlsx` y `FACORE_AAAA_MM.xlsx`, guardados en la carpeta Reportes de OneDrive y actualizados cada noche. Script `reportes/generar_reportes.py` en los archivos del proyecto de Claude
 - **v01.02.02:** se omiten las transacciones de menos de $500 en la carga, el cierre y los reportes (script v01.01.02)
 - **v01.02.03 (2026-12-29):** la rutina se separa en dos tareas independientes: cierre, correo y Excel a las 22:00 (sin aprobación) y carga en Vivo a las 22:10 (con ingreso y aprobación de Mario)
-- **v01.03.01 (2026-12-29):** nuevo Libro de Ventas mensual de VLT en Excel (fecha, venta neta, venta con IVA, cantidad y totales), cuadrado con el portal de Vivo; la versión definitiva se genera al cargar el último día del mes
+- **v01.03.01 (2026-12-29):** nuevo Libro de Ventas mensual de VLT en Excel (fecha, venta neta, venta con IVA, cantidad y totales), cuadrado con el portal de Vivo
+- **v01.03.02 (2026-12-29):** el Libro de Ventas se actualiza cada noche y se envía adjunto al correo del cierre del último día de cada mes
 - Pendiente: definir la localidad de Volante 01, 02 y 03
 
 ---
