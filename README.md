@@ -16,7 +16,7 @@
 | 3 | SII Extractor | 🟡 En curso | [ver](https://github.com/Macora01/sii-extractor/blob/main/SII_EXTRACTOR.md) (repo privado, requiere login) | Alertas Discord del worker; apagar el cron del Mac tras la mensual de noviembre; validar monetización con pilotos |
 | 4 | qre-clau (lector QR, qrc.facore.cl) — v01.14.01 | 🟡 En curso | [ver](https://github.com/Macora01/qre-clau/blob/main/README.md) (repo privado, requiere login) | Probar en el teléfono la cámara y "Compartir" |
 | 5 | Simulaciones (videos para Instagram) | 🟡 En curso | Sin repositorio (código en los archivos del proyecto de Claude) | Revisar los ocho videos antes de publicarlos |
-| 6 | Reporte VLT diario y cierre por localidad — v01.03.04 | 🟡 En curso | Sin repositorio (rutina programada en el proyecto "Reporte VLT diario" de Claude) | Definir la localidad de Volante 01, 02 y 03 |
+| 6 | Reporte VLT diario y cierre por localidad — v01.04.01 | 🟡 En curso | Sin repositorio (rutina programada en el proyecto "Reporte VLT diario" de Claude) | Definir la localidad de Volante 01, 02 y 03 |
 
 ---
 
@@ -48,7 +48,7 @@
 - **v01.03.02 (2026-12-29):** el Libro de Ventas se actualiza cada noche y se envía adjunto al correo del cierre del último día de cada mes
 - **v01.03.03 (2026-12-29):** el cierre diario agrega una columna de ventas en efectivo por punto de venta, leída de Haulmer > Informes > Ventas
 - **v01.03.04 (2026-12-29):** el correo del cierre se envía también a un segundo destinatario, solo informativo
-- Pendiente: definir si el efectivo se suma a la carga en Vivo y al Libro de Ventas
+- **v01.04.01 (2026-12-29):** las ventas en efectivo (Haulmer > Ventas > filtro Venta Efectivo) se suman a la carga en Vivo, al cierre, a los Excel mensuales y al Libro de Ventas
 - Pendiente: definir la localidad de Volante 01, 02 y 03
 
 ---
