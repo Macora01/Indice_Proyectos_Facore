@@ -17,6 +17,7 @@
 | 4 | qre-clau (lector QR, qrc.facore.cl) — v01.14.01 | 🟡 En curso | [ver](https://github.com/Macora01/qre-clau/blob/main/README.md) (repo privado, requiere login) | Probar en el teléfono la cámara y "Compartir" |
 | 5 | Simulaciones (videos para Instagram) | 🟡 En curso | Sin repositorio (código en los archivos del proyecto de Claude) | Revisar los ocho videos antes de publicarlos |
 | 6 | Reporte VLT diario y cierre por localidad — v01.04.01 | 🟡 En curso | Sin repositorio (rutina programada en el proyecto "Reporte VLT diario" de Claude) | Definir la localidad de Volante 01, 02 y 03 |
+| 7 | IG mario.collado.50 (publicación diaria) — v02.01.02 | 🟡 En curso | Sin repositorio (contenido en OneDrive, `Claude/Proyectos/Instagram mc50`) | Preparar el lote 03 antes del 28 de enero de 2027 |
 
 ---
 
@@ -29,6 +30,14 @@
 | 🔴 | Bloqueado — esperando algo externo |
 | ⚫ | Pausado — sin actividad reciente |
 | ✅ | Terminado |
+
+---
+
+## Notas IG mario.collado.50 (2026-12-31)
+
+- Rutina diaria a las 20:00 (hora de Chile): publica el post y la historia aprobados en el `calendario.json` de cada lote
+- **Lote 02 v02.01.02:** tres SIticias nuevas (órix árabe, Amazonía y paneles solares enchufables) reemplazan tres piezas repetidas el 12, 13 y 25 de enero de 2027
+- **Registro de temas v01.01.02:** `registro-temas.json` reúne lo publicado, lo programado y lo descartado, para no repetir temas sin un avance relevante
 
 ---
 
@@ -116,4 +125,4 @@
 
 ---
 
-*Última actualización: 2026-12-29*
+*Última actualización: 2026-12-31*
