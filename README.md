@@ -18,6 +18,7 @@
 | 5 | Simulaciones (videos para Instagram) | 🟡 En curso | Sin repositorio (código en los archivos del proyecto de Claude) | Revisar los ocho videos antes de publicarlos |
 | 6 | Reporte VLT diario y cierre por localidad — v01.04.02 | 🟡 En curso | Sin repositorio (rutina programada en el proyecto "Reporte VLT diario" de Claude) | Definir la localidad de Volante 01, 02 y 03 |
 | 7 | IG mario.collado.50 (publicación diaria) — v02.01.02 | 🟡 En curso | Sin repositorio (contenido en OneDrive, `Claude/Proyectos/Instagram mc50`) | Preparar el lote 03 antes del 28 de enero de 2027 |
+| 8 | Energía solar casa (estudio, plan y cotización) — v01.01.01 | 🟡 En curso | Sin repositorio (documento privado en el proyecto "Energía solar casa" de Claude) | Pedir tres cotizaciones a instaladores autorizados por la SEC |
 
 ---
 
@@ -30,6 +31,13 @@
 | 🔴 | Bloqueado — esperando algo externo |
 | ⚫ | Pausado — sin actividad reciente |
 | ✅ | Terminado |
+
+---
+
+## Notas Energía solar casa (2027-01-01)
+
+- **v01.01.01:** primer plan con alternativas, cotización referencial, diseño, calendario 2027 y lista de exigencias para los instaladores
+- Pendiente: cotizaciones formales y visita técnica
 
 ---
 
@@ -126,4 +134,4 @@
 
 ---
 
-*Última actualización: 2026-12-31*
+*Última actualización: 2027-01-01*
