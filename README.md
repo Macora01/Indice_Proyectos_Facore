@@ -16,7 +16,7 @@
 | 3 | SII Extractor | 🟡 En curso | [ver](https://github.com/Macora01/sii-extractor/blob/main/SII_EXTRACTOR.md) (repo privado, requiere login) | Alertas Discord del worker; apagar el cron del Mac tras la mensual de noviembre; validar monetización con pilotos |
 | 4 | qre-clau (lector QR, qrc.facore.cl) — v01.14.01 | 🟡 En curso | [ver](https://github.com/Macora01/qre-clau/blob/main/README.md) (repo privado, requiere login) | Probar en el teléfono la cámara y "Compartir" |
 | 5 | Simulaciones (videos para Instagram) | 🟡 En curso | Sin repositorio (código en los archivos del proyecto de Claude) | Revisar los ocho videos antes de publicarlos |
-| 6 | Reporte VLT diario y cierre por localidad — v01.04.01 | 🟡 En curso | Sin repositorio (rutina programada en el proyecto "Reporte VLT diario" de Claude) | Definir la localidad de Volante 01, 02 y 03 |
+| 6 | Reporte VLT diario y cierre por localidad — v01.04.02 | 🟡 En curso | Sin repositorio (rutina programada en el proyecto "Reporte VLT diario" de Claude) | Definir la localidad de Volante 01, 02 y 03 |
 | 7 | IG mario.collado.50 (publicación diaria) — v02.01.02 | 🟡 En curso | Sin repositorio (contenido en OneDrive, `Claude/Proyectos/Instagram mc50`) | Preparar el lote 03 antes del 28 de enero de 2027 |
 
 ---
@@ -58,6 +58,7 @@
 - **v01.03.03 (2026-12-29):** el cierre diario agrega una columna de ventas en efectivo por punto de venta, leída de Haulmer > Informes > Ventas
 - **v01.03.04 (2026-12-29):** el correo del cierre se envía también a un segundo destinatario, solo informativo
 - **v01.04.01 (2026-12-29):** las ventas en efectivo (Haulmer > Ventas > filtro Venta Efectivo) se suman a la carga en Vivo, al cierre, a los Excel mensuales y al Libro de Ventas
+- **v01.04.02 (2026-12-31):** el correo del cierre va siempre sin adjuntos (con adjunto se veía ilegible en el iPhone) y el Libro de Ventas de fin de mes sale en un correo aparte; si Haulmer falla al generar el archivo del mes, se pide solo el día y se une al anterior. Primer cierre de mes completo en Vivo: libro subido y período cerrado, con aprobación
 - Pendiente: definir la localidad de Volante 01, 02 y 03
 
 ---
